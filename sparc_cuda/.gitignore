@@ -1,0 +1,7 @@
+build/
+sparc_cuda
+nsight_results/
+output/
+*.o
+*.ncu-rep
+*.nsys-rep
