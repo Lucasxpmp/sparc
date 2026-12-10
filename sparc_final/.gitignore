@@ -1,0 +1,15 @@
+# build trees
+build*/
+
+# run outputs and scratch
+output/
+fill/
+check_*/
+viz/runs/
+*.bin
+*.err
+*.o
+*.out
+*.log
+test/
+results/
